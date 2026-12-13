@@ -43,10 +43,10 @@ bash ./ShellRift-Window.sh --lhost x.x.x.x --lport 9001 --sport 8000
 
 ### victim view
 
-<img width="1200" height="1010" alt="home-screen" src="https://github.com/user-attachments/assets/01279012-889e-48de-b380-5f8f2efd7167" />
+<img width="1800" height="1010" alt="home-screen" src="https://github.com/user-attachments/assets/01279012-889e-48de-b380-5f8f2efd7167" />
 
 
 ### Attacker Terminal
 
-<img width="1200" height="791" alt="kali-screen" src="https://github.com/user-attachments/assets/dcc03897-84cc-47db-8d99-c639b0ec046b" />
+<img width="1800" height="791" alt="kali-screen" src="https://github.com/user-attachments/assets/dcc03897-84cc-47db-8d99-c639b0ec046b" />
 
